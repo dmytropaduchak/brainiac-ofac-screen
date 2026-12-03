@@ -2,7 +2,7 @@ name: BRAINIAC OFAC Screen
 description: Screen a vendor legal name against the official OFAC SDN list via BRAINIAC API.
 author: BRAINIAC team
 branding:
-  icon: alert
+  icon: alert-triangle
   color: red
 inputs:
   api-key:
