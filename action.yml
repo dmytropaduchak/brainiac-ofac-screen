@@ -1,0 +1,24 @@
+name: BRAINIAC OFAC Screen
+description: Screen a vendor legal name against the official OFAC SDN list via BRAINIAC API.
+author: BRAINIAC team
+branding:
+  icon: alert
+  color: red
+inputs:
+  api-key:
+    description: Optional BRAINIAC API key (Free/Pro). Leave empty for x402 pay-as-you-go.
+    required: false
+  api-base:
+    description: BRAINIAC API origin.
+    required: false
+    default: https://www.brainiac.software
+  legal-name:
+    description: Vendor legal name to screen against OFAC SDN.
+    required: false
+  fail-on-hit:
+    description: If true, fail the job when OFAC screening returns a hit/match.
+    required: false
+    default: "true"
+runs:
+  using: node20
+  main: dist/index.js
